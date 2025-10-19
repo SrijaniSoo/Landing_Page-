@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color:rgb(114, 88, 101,0.881) ;
+    display: flex;/*Here main container is the parent container and part1,2,3 are the children of it. o as they are div tag so they all come in next line. That's why we are using display flex. So that this all children are come into one single line.*/
+}
+
+#part1{
+    height: 100%;
+    width: 26%;
+   /* background-color: brown;*/
+}
+
+#part2{
+    height: 100%;
+    width: 67%;
+    background-color:blueviolet;
+    background-image: url('model_image.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#overlay{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(123, 114, 117, 0.393);
+}
+
+#part3{
+    height: 100%;
+    width: 7%;
+   /* background-color:orchid;*/
+}
+
+#text-div{
+    /* height: 300px; */
+    position: absolute;
+    width: 400px;
+    /* background-color: brown; */
+    left: 7%;
+    top: 50%;
+    transform: translate(0,-50%);  
+}
+
+#text-div >h1{
+    text-transform:uppercase;
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+    font-size: 95px;
+    line-height: 78px;
+}
+
+#small-img-div{
+    height: 300px;
+    width: 200px;
+    background-image: url('small_image.jpg');
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top:50%;
+    right:3%;
+    transform: translate(0,-50%);
+}
+
+#vertical-text{
+    position: absolute;
+    /* width: 100%; */
+    /* background-color: burlywood; */
+    /* right: 3%; */
+    transform: rotate(90deg);
+    transform-origin: 0% 0%;
+    right: -43%;
+}
+
+#vertical-text h1{
+    font-size: 55px;
+    font-weight: 700;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /*Prefix: The -webkit- prefix means this property was originally made for WebKit-based browsers (like Chrome, Safari, Edge).*/
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: white;
+    color:transparent;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    
+}
+
+
+#nav{
+    position: absolute;
+    width: 450px;
+    display: flex;
+    align-items: center;
+    /* background-color: brown; */
+    justify-content: space-between;
+    left: 7%;
+    top: 5%;
+}
+
+#nav img{
+    height: 60px;
+    /* width: 100px; */
+}
+
+#nav h5{
+    font-size:20px ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:white;
+}
